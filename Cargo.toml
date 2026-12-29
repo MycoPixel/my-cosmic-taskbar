@@ -83,3 +83,4 @@ sctk = { package = "smithay-client-toolkit", version = "0.20.0" }
 opt-level = 3
 panic = "abort"
 lto = "thin"
+strip = true
