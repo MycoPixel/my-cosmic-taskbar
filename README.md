@@ -140,9 +140,34 @@ do on vertical panels.
 
 ## Build & install
 
+### Prebuilt packages
+
+Download the latest packages from
+[GitHub Releases](https://github.com/MycoPixel/my-cosmic-taskbar/releases):
+
+- **Pop!_OS / Ubuntu / Debian**
+  ```sh
+  sudo apt install ./cosmic-ext-applet-taskbar_1.3.1_amd64.deb
+  ```
+- **Fedora COSMIC Spin / RPM distributions**
+  ```sh
+  sudo dnf install ./cosmic-ext-applet-taskbar-1.3.1-1.x86_64.rpm
+  ```
+- **Any COSMIC distribution, user-local (no root)**
+  ```sh
+  tar xzf cosmic-ext-applet-taskbar-1.3.1-x86_64-linux.tar.gz
+  cd cosmic-ext-applet-taskbar-1.3.1-x86_64-linux
+  ./install.sh
+  ```
+
+The prebuilt binary is built on Ubuntu 24.04 (glibc 2.39) so it works on
+Pop!_OS 24.04 and on newer-glibc distributions such as Fedora COSMIC Spin.
+
+### From source
+
 ```sh
-git clone <your fork of cosmic-ext-applet-taskbar>
-cd cosmic-ext-applet-taskbar
+git clone https://github.com/MycoPixel/my-cosmic-taskbar.git
+cd my-cosmic-taskbar
 ./install.sh
 ```
 
@@ -195,6 +220,12 @@ Then remove it from the bar in Settings. To drop the settings as well, delete
 
 ## Changes from the original applet
 
+- **1.3.0**: configurable click/double-click/middle-click/scroll actions, hover
+  previews, window sorting and move-to-front, minimized-window display modes,
+  indicator styles, button shape/spacing/icon scale, auto icon-only fallback,
+  label ellipsis/case/monospace/tooltip options, pinned-app controls, extra
+  window actions (fullscreen, sticky, move workspace, minimize/close all), and
+  grouped-click behavior.
 - **1.2.0**: expanded settings popup (appearance, behavior, pinned apps),
   pinned apps that absorb their windows and act as launchers, window previews in
   the context menu, minimize/maximize/restore/close-window actions, config

@@ -11,7 +11,7 @@ BIN_NAME="cosmic-ext-applet-taskbar"
 DESKTOP="com.cosmicext.Taskbar.desktop"
 BIN_DIR="${HOME}/.local/bin"
 APP_DIR="${HOME}/.local/share/applications"
-MIN_GLIBC="2.43"
+MIN_GLIBC="2.39"
 
 if [ -f Cargo.toml ] && [ -f Cargo.lock ] && command -v cargo >/dev/null 2>&1; then
     echo ">> Building release binary (the first build compiles libcosmic and can take a while)..."
