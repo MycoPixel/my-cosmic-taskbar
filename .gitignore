@@ -1,0 +1,21 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Compiled applet binary (publish via GitHub Releases instead)
+/cosmic-ext-applet-taskbar
+
+# Object / static / shared libraries
+*.o
+*.a
+*.so
+*.rlib
+*.rmeta
+
+# Editor and OS junk
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
